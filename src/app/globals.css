@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Placeholder tokens for the first version; the final palette comes with the design work. */
+@theme {
+  --color-surface: #f4f5f7;
+  --color-card: #ffffff;
+  --color-ink: #1f2937;
+  --color-muted: #6b7280;
+  --color-line: #d9dde3;
+
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fee2e2;
+}
+
+@layer base {
+  body {
+    background: var(--color-surface);
+    color: var(--color-ink);
+  }
+}
