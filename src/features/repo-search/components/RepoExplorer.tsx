@@ -34,7 +34,6 @@ export function RepoExplorer({ currentYear }: { currentYear: number }) {
   const [term, setTerm] = useState("");
   const [filters, setFilters] = useState<RepoFilters>(DEFAULT_FILTERS);
   const [selected, setSelected] = useState<Repo | null>(null);
-  /** The latest random pick, shown first until another repository is chosen. */
   const [pinned, setPinned] = useState<Repo | null>(null);
 
   const query = useDebouncedValue(term, SEARCH_DEBOUNCE_MS);

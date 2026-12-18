@@ -27,7 +27,6 @@ export interface RepoSearchResponse {
   items: Repo[];
 }
 
-/** GitHub search sort keys the app offers. */
 export type RepoSort = "stars" | "forks" | "updated";
 
 export interface RepoFilters {

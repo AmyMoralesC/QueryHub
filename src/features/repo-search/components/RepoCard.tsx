@@ -31,7 +31,6 @@ export function LanguageTag({ language }: { language: string | null }) {
   );
 }
 
-/** One repository in the ranking. Selecting it opens the info panel. */
 export function RepoCard({ repo, isSelected, onSelect, rank }: RepoCardProps) {
   const isRandom = rank === null;
 
@@ -46,7 +45,6 @@ export function RepoCard({ repo, isSelected, onSelect, rank }: RepoCardProps) {
           : "border-white/[0.07] bg-linear-to-b from-panel/60 to-deep/60 shadow-[inset_0_1px_0_rgb(255_255_255/0.05),0_12px_32px_-18px_rgb(0_0_0/0.8)] hover:border-branch/35 hover:from-panel/75"
       }`}
     >
-      {/* A line of light along the top edge, lit on hover and while selected. */}
       <span
         aria-hidden="true"
         className={`absolute inset-x-8 top-0 h-px bg-linear-to-r from-transparent via-branch-soft to-transparent transition-opacity duration-300 ${

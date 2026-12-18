@@ -11,7 +11,7 @@ export const contributorKeys = {
 
 /**
  * Loads the top contributors of the selected repository only once one is
- * selected. Contributor lists change slowly, so a repo opened twice reuses
+ * selected. Contributor lists change slowly, so a repository opened twice reuses
  * the cached answer instead of spending the 60 requests/hour core limit.
  */
 export function useRepoContributors(fullName: string | null) {
