@@ -27,20 +27,8 @@ export interface RepoSearchResponse {
   items: Repo[];
 }
 
-/** GitHub search sort keys the app offers. */
-export type RepoSort = "stars" | "forks" | "updated";
-
-export interface RepoFilters {
-  /** GitHub language name, e.g. "TypeScript". Empty means any. */
-  language: string;
-  /** Year the repository was created. Null means any. */
-  year: number | null;
-  sort: RepoSort;
-}
-
 export interface RepoSearchParams {
   query: string;
-  filters: RepoFilters;
   page: number;
   perPage: number;
 }
@@ -50,12 +38,4 @@ export interface RepoSearchPage {
   page: number;
   totalCount: number;
   hasMore: boolean;
-}
-
-export interface Contributor {
-  id: number;
-  login: string;
-  avatar_url: string;
-  html_url: string;
-  contributions: number;
 }
